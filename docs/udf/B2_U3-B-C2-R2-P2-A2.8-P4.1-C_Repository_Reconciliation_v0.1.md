@@ -1,0 +1,7 @@
+# A2.8-P4.1-C — Repository reconciliation and artifact migration
+The active computation and code workspace is node01. The Mac is the historical archive, not a second Git repository. Code and research artifacts follow separate transfer paths.
+- Preserve existing Git history and all frozen run artifacts. Do not force-push, force-add private data, blindly stage a directory, overwrite same-path content, or delete the source archive.
+- New run outputs are ignored by default. Existing tracked historical artifacts stay tracked. Curated aggregate receipts may be considered separately after content review; raw/derived case-level records, reference bundles, model caches and rank lists remain outside Git.
+- Use direct owner-controlled transfer to a private ignored staging directory. Verify exact hashes of the pinned dependency closure and compare common code paths byte-for-byte. Different files remain separate for adjudication. Older unpinned code is held as a historical archive, not automatically activated.
+- The source-only generation pack is a separate access scope. Transfer authorization is for the owner's node01 environment only, not public upload, external model dispatch, re-execution of consumed scoring authorization, scientific mapping or release.
+- The verification program does not execute a model, historical scorer, or any Git write. Promotion only creates missing pinned run assets and rechecks their digests. New P4.2 implementation must enforce source-only input allowlists regardless of which other historical assets are stored on the server.

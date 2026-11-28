@@ -1,0 +1,1 @@
+{"gpu_used":false,"new_launcher":"tmux isolated socket","new_script_sha256":"2f02dd0f93d2d1c317aa851b867295c98fc47cd7304c1f3c34b951867c771bab","only_pid_receipt_path_changed":true,"previous_log_sha256":"b2b87c521277aab997f8c0cf5a9fc84be671ed950f8acc29883b157f9304f097","previous_pid":1606485,"prior_artifacts_retained":true,"status":"FIRST_NOHUP_EXITED_WITHOUT_COMPLETION_RECEIPT"}

@@ -1,0 +1,16 @@
+.runtime/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.DS_Store

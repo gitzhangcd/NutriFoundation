@@ -1,0 +1,50 @@
+[
+  {
+    "profile_id": "agy_neon_xhigh",
+    "provider": "agy",
+    "model": "gemini-4-neon-xhigh",
+    "reasoning_effort": null,
+    "task_type": "generate",
+    "enabled": true
+  },
+  {
+    "profile_id": "codex_astra_ultra",
+    "provider": "codex",
+    "model": "gpt-6-astra",
+    "reasoning_effort": "ultra",
+    "task_type": "generate",
+    "enabled": true
+  },
+  {
+    "profile_id": "codex_61_sol_ultra",
+    "provider": "codex",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "ultra",
+    "task_type": "generate",
+    "enabled": true
+  },
+  {
+    "profile_id": "cursor_opus55_max",
+    "provider": "cursor",
+    "model": "claude-opus-5-5-max",
+    "reasoning_effort": null,
+    "task_type": "generate",
+    "enabled": true
+  },
+  {
+    "profile_id": "cursor_fable52_max",
+    "provider": "cursor",
+    "model": "claude-fable-5-2-max",
+    "reasoning_effort": null,
+    "task_type": "generate",
+    "enabled": true
+  },
+  {
+    "profile_id": "cursor_sol56_max",
+    "provider": "cursor",
+    "model": "gpt-5.6-sol-max",
+    "reasoning_effort": null,
+    "task_type": "generate",
+    "enabled": true
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "profile_id": "agy_neon_high",
+    "provider": "agy",
+    "model": "gemini-4-neon-high",
+    "task_type": "generate",
+    "enabled": true
+  },
+  {
+    "profile_id": "codex_53",
+    "provider": "codex",
+    "model": "gpt-5.3-codex",
+    "task_type": "generate",
+    "enabled": true
+  },
+  {
+    "profile_id": "cursor_composer25",
+    "provider": "cursor",
+    "model": "composer-2.5",
+    "task_type": "generate",
+    "enabled": true
+  },
+  {
+    "profile_id": "qwen_local_reserved",
+    "provider": "qwen_local",
+    "model": "Qwen3-4B-Instruct-2507",
+    "task_type": "generate",
+    "enabled": false
+  },
+  {
+    "profile_id": "compatible_reserved",
+    "provider": "openai_compatible",
+    "model": "configure-explicit-model",
+    "task_type": "generate",
+    "enabled": false
+  },
+  {
+    "profile_id": "jev_reserved",
+    "provider": "jev",
+    "model": "configure-explicit-version",
+    "task_type": "decide",
+    "enabled": false
+  }
+]

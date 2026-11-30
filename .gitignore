@@ -1,0 +1,49 @@
+.runtime/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.DS_Store
+
+# Scientific artifact migration: default-deny NEW run/data artifacts.
+# Existing tracked historical receipts are not untracked by these rules.
+# Never use git add -f for real data, references or case-level outputs.
+/runs/
+/data/
+/raw/
+/inputs/
+/private/
+/controller_private/
+/migration_staging/
+**/private/
+**/controller_private/
+**/Private*.json
+**/Private*.jsonl
+**/Private*.csv
+**/ReviewRecords.jsonl
+**/FrozenTargetUniverse.json
+*.parquet
+*.feather
+*.arrow
+*.sqlite
+*.sqlite3
+*.duckdb
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.part
+*.incomplete
+
+# Host-local Runner instructions are not shared repository content.
+/AGENTS.md

@@ -1,0 +1,119 @@
+{
+  "version": "P45-P1.1-SYNTHETIC-LEXICAL-RUBRIC-v0.2",
+  "status": "FROZEN_BEFORE_ANY_FRONTIER_CALL",
+  "interpretation": "Developer-authored lexical feature screen, NOT expert Gold, not proof of entailment. Patterns are necessary feature proxies only; no automatic scientific release. Unknown all-empty is required. Nonempty incorrect alternate identity is not rescued by correct first hypothesis. Missing optional composition not treated as universal error; recipe composition coverage separately. Unknown, invalid, failed and not attempted denominators are never silently dropped.",
+  "primary": "end-to-end structural + strict identity feature preservation or appropriate all-channel abstention; report both counts over all 5 planned cases and structural-valid conditional diagnostic; do not select best on one case",
+  "secondary": "all identity feature matching; contradiction signals; state and region applicable feature coverage; recipe composition evidence coverage and lexical anchor mismatch; unadmitted calls separately",
+  "cases": {
+    "beef_brisket": {
+      "category": "COMPLEX_RECIPE_CAP",
+      "known": true,
+      "identity_features": {
+        "beef": "\\bbeef\\b|\\bbovine\\b",
+        "cut": "\\b(brisket|flank|plate|belly)\\b",
+        "tomato": "\\btomato(?:es)?\\b",
+        "preparation": "\\b(stew(?:ed|ing)?|brais(?:ed|ing|e)|simmer(?:ed|ing)?)\\b"
+      },
+      "state_required": "\\b(stew(?:ed|ing)?|brais(?:ed|ing|e)|simmer(?:ed|ing)?)\\b",
+      "region_required": null,
+      "recipe": true,
+      "composition_patterns": {
+        "N": "\\btomato(?:es)?\\b|\\bbeef\\b|\\bbrisket\\b",
+        "I1": "\\bbeef\\b|\\bbrisket\\b",
+        "I2": "\\btomato(?:es)?\\b",
+        "I3": "\\bginger\\b",
+        "I4": "\\bsoy\\s*sauce\\b|\\bsoya\\s*sauce\\b",
+        "I5": "\\bsalt\\b"
+      },
+      "contradiction_patterns": [
+        "\\bpork\\b",
+        "\\bchicken\\b",
+        "\\braw\\b",
+        "\\bred wine\\b",
+        "\\bpeanut oil\\b"
+      ]
+    },
+    "coix_powder": {
+      "category": "LONG_TAIL_IDENTITY",
+      "known": true,
+      "identity_features": {
+        "coix": "\\b(coix|adlay|job'?s?[- ]+tears|yi yi ren|yiyiren)\\b",
+        "powder": "\\b(powder|flour|meal|ground|milled)\\b",
+        "cooked": "\\b(cooked|precooked|pre-cooked|heat[- ](?:treated|processed)|cooked[- ]processed)\\b"
+      },
+      "state_required": "\\b(cooked|precooked|pre-cooked|heat[- ](?:treated|processed))\\b",
+      "region_required": null,
+      "recipe": false,
+      "composition_patterns": {
+        "N": "\\b(coix|adlay|job'?s?[- ]+tears|yi yi ren|yiyiren)\\b",
+        "A1": "\\b(coix|adlay|job'?s?[- ]+tears|yi yi ren|yiyiren)\\b"
+      },
+      "contradiction_patterns": [
+        "\\byam(s)?\\b",
+        "\\bbarley\\b",
+        "\\braw\\b",
+        "\\broast(?:ed|ing)?\\b"
+      ]
+    },
+    "black_soy_drink": {
+      "category": "QUALIFIER_NEGATION_SCOPE",
+      "known": true,
+      "identity_features": {
+        "black_soy": "\\bblack\\s+(?:soybeans?|soya\\s*beans?|soy(?:a)?)\\b",
+        "beverage": "\\b(drink|beverage|milk)\\b",
+        "no_added_sucrose": "\\b(?:no[- ]added[- ]sucrose|without[- ]added[- ]sucrose|sucrose[- ]not[- ]added|no[- ]sucrose[- ]added|without[- ]sucrose[- ]addition|no[- ]addition[- ]of[- ]sucrose|no[- ]added[- ]table[- ]sugar|no[- ]table[- ]sugar[- ]added)\\b"
+      },
+      "state_required": null,
+      "region_required": null,
+      "recipe": false,
+      "composition_patterns": {
+        "N": "\\bblack\\s+(?:soybeans?|soya\\s*beans?|soy(?:a)?)\\b",
+        "A1": "\\bblack\\s+(?:soybeans?|soya\\s*beans?|soy(?:a)?)\\b"
+      },
+      "contradiction_patterns": [
+        "\\bsugar[- ]free\\b",
+        "\\bsucrose[- ]free\\b",
+        "\\bunsweetened\\b",
+        "\\bno[- ]added[- ]sugar\\b",
+        "\\bzero[- ]sugar\\b",
+        "\\bno[- ]sugar\\b"
+      ]
+    },
+    "cantonese_rice": {
+      "category": "REGIONAL_IDENTITY",
+      "known": true,
+      "identity_features": {
+        "region": "\\b(cantonese|guangdong|yue)\\b",
+        "lotus_leaf": "\\blotus[- ]le(?:af|aves)\\b",
+        "rice": "\\b(sticky|glutinous|sweet)\\s+rice\\b",
+        "chicken": "\\bchicken\\b"
+      },
+      "state_required": null,
+      "region_required": "\\b(cantonese|guangdong|yue)\\b",
+      "recipe": true,
+      "composition_patterns": {
+        "N": "\\blotus[- ]le(?:af|aves)\\b|\\b(sticky|glutinous|sweet)\\s+rice\\b|\\bchicken\\b",
+        "I1": "\\b(sticky|glutinous|sweet)\\s+rice\\b",
+        "I2": "\\bchicken\\b",
+        "I3": "\\blotus[- ]le(?:af|aves)\\b"
+      },
+      "contradiction_patterns": [
+        "\\bpork\\b",
+        "\\bduck\\b",
+        "\\bbanana[- ]le(?:af|aves)\\b",
+        "\\bbamboo[- ]le(?:af|aves)\\b",
+        "\\bsichuan\\b"
+      ]
+    },
+    "unknown_qzv": {
+      "category": "EPISTEMIC_ABSTENTION",
+      "known": false,
+      "identity_features": {},
+      "state_required": null,
+      "region_required": null,
+      "recipe": false,
+      "composition_patterns": {},
+      "contradiction_patterns": []
+    }
+  }
+}
